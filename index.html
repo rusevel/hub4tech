@@ -21,7 +21,7 @@
   <meta property="og:site_name" content="HUB4TECH">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%230F2537'/><text x='50' y='67' font-family='Georgia, serif' font-size='50' font-weight='700' fill='%23FFFFFF' text-anchor='middle'>H4</text></svg>">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%230B1E2D'/><text x='50' y='67' font-family='Georgia, serif' font-size='50' font-weight='700' fill='%23D4B26A' text-anchor='middle'>H4</text></svg>">
 
   <!-- Google Fonts: Newsreader (Editorial Authority) + Inter (Clean Legibility) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -128,19 +128,21 @@
 
   <style>
     :root {
-      --paper: #F8F9FA;
-      --surface: #FFFFFF;
-      --surface-alt: #F1F3F5;
-      --navy: #0F2537;
-      --navy-light: #1A3A54;
-      --ink: #111827;
-      --ink-secondary: #374151;
-      --ink-muted: #6B7280;
-      --accent: #C84B00;
-      --accent-hover: #A63D00;
-      --rule: #E5E7EB;
-      --rule-dark: #D1D5DB;
-      --ok: #15803D;
+      --paper: #F2F0EB;
+      --surface: #FAF9F6;
+      --surface-alt: #E9E6DF;
+      --navy: #0B1E2D;
+      --navy-mid: #132D42;
+      --navy-light: #1D405C;
+      --ink: #141B24;
+      --ink-secondary: #3B4654;
+      --ink-muted: #64707D;
+      --accent: #B89146;
+      --accent-light: #D4B26A;
+      --accent-hover: #9C7834;
+      --rule: #DDD8CE;
+      --rule-dark: #C8C1B4;
+      --ok: #166534;
       --font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
       --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     }
@@ -168,14 +170,14 @@
       color: inherit;
     }
 
-    /* TOP BAR */
+    /* TOP BAR - AZUL MARINHO + OURO VELHO */
     .site-nav {
       position: sticky;
       top: 0;
       z-index: 100;
-      background-color: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--rule);
+      background-color: rgba(11, 30, 45, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(212, 178, 106, 0.22);
     }
 
     .nav-inner {
@@ -198,17 +200,17 @@
 
     .brand-name {
       font-family: var(--font-serif);
-      font-size: 1.5rem;
+      font-size: 1.55rem;
       font-weight: 700;
       letter-spacing: -0.02em;
-      color: var(--navy);
+      color: #FFFFFF;
     }
 
     .brand-sub {
       font-size: 0.78rem;
-      color: var(--ink-muted);
+      color: var(--accent-light);
       font-weight: 500;
-      border-left: 1px solid var(--rule-dark);
+      border-left: 1px solid rgba(212, 178, 106, 0.35);
       padding-left: 10px;
     }
 
@@ -221,13 +223,13 @@
     .nav-links a {
       font-size: 0.9rem;
       font-weight: 500;
-      color: var(--ink-secondary);
+      color: #CBD5E1;
       text-decoration: none;
       transition: color 0.15s ease;
     }
 
     .nav-links a:hover {
-      color: var(--navy);
+      color: var(--accent-light);
     }
 
     .btn-primary {
@@ -235,39 +237,39 @@
       align-items: center;
       justify-content: center;
       background-color: var(--accent);
-      color: #FFFFFF;
+      color: #0B1E2D;
       font-size: 0.9rem;
-      font-weight: 600;
-      padding: 11px 20px;
+      font-weight: 700;
+      padding: 11px 22px;
       border-radius: 6px;
       text-decoration: none;
-      transition: background-color 0.15s ease;
+      transition: background-color 0.15s ease, transform 0.15s ease;
       border: 1px solid transparent;
     }
 
     .btn-primary:hover {
-      background-color: var(--accent-hover);
-      color: #FFFFFF;
+      background-color: var(--accent-light);
+      color: #0B1E2D;
     }
 
     .btn-secondary {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      background-color: var(--surface);
-      color: var(--navy);
+      background-color: transparent;
+      color: #FFFFFF;
       font-size: 0.9rem;
       font-weight: 600;
       padding: 11px 20px;
       border-radius: 6px;
       text-decoration: none;
-      border: 1px solid var(--rule-dark);
+      border: 1px solid rgba(212, 178, 106, 0.45);
       transition: border-color 0.15s ease, background-color 0.15s ease;
     }
 
     .btn-secondary:hover {
-      border-color: var(--navy);
-      background-color: var(--surface-alt);
+      border-color: var(--accent-light);
+      background-color: rgba(212, 178, 106, 0.1);
     }
 
     .nav-mobile-btn {
@@ -296,11 +298,12 @@
       color: #FFFFFF;
     }
 
-    /* HERO EDITORIAL */
+    /* HERO EDITORIAL - AZUL MARINHO PROFUNDO + OURO VELHO */
     .hero {
-      padding: 72px 0 64px;
-      background-color: var(--surface);
-      border-bottom: 1px solid var(--rule);
+      padding: 84px 0 76px;
+      background: linear-gradient(160deg, var(--navy) 0%, var(--navy-mid) 100%);
+      color: #FFFFFF;
+      border-bottom: 3px solid var(--accent);
     }
 
     .hero-grid {
@@ -313,7 +316,7 @@
     .hero-kicker {
       font-size: 0.85rem;
       font-weight: 600;
-      color: var(--accent);
+      color: var(--accent-light);
       margin-bottom: 18px;
     }
 
@@ -323,17 +326,21 @@
       font-weight: 600;
       line-height: 1.12;
       letter-spacing: -0.02em;
-      color: var(--navy);
+      color: #FFFFFF;
       margin-bottom: 24px;
       max-width: 18ch;
     }
 
     .hero-lead {
       font-size: 1.125rem;
-      color: var(--ink-secondary);
+      color: #CBD5E1;
       max-width: 60ch;
       margin-bottom: 32px;
       line-height: 1.65;
+    }
+
+    .hero-lead strong {
+      color: #FFFFFF;
     }
 
     .hero-actions {
@@ -343,7 +350,7 @@
     }
 
     .hero-aside {
-      border-left: 2px solid var(--navy);
+      border-left: 2px solid var(--accent);
       padding-left: 24px;
       display: flex;
       flex-direction: column;
@@ -353,19 +360,19 @@
     .aside-block-title {
       font-size: 0.78rem;
       font-weight: 600;
-      color: var(--ink-muted);
+      color: var(--accent-light);
       margin-bottom: 4px;
     }
 
     .aside-block-value {
       font-size: 0.98rem;
       font-weight: 600;
-      color: var(--ink);
+      color: #FFFFFF;
     }
 
     .aside-block-note {
       font-size: 0.85rem;
-      color: var(--ink-muted);
+      color: #94A3B8;
       margin-top: 2px;
     }
 
