@@ -792,7 +792,7 @@
 
       const targetWaUrl = 'https://wa.me/5511969293429?text=' + encodeURIComponent(msgLines);
 
-      // 1. Atualiza UI e link WhatsApp ANTES de qualquer await (imune a bloqueio de popup e a falha de API)
+      1. Atualiza UI e link WhatsApp ANTES de qualquer await (imune a bloqueio de popup e a falha de API)
       document.getElementById('btnWhatsAppDirect').href = targetWaUrl;
       document.getElementById('leadUserDisplayName').textContent = name;
       document.getElementById('instantDiagCard').textContent = getDiagnosisRecommendation(bottleneck, segment);
@@ -810,7 +810,7 @@
 
       if (hp) return;
 
-      // 2. Envio assíncrono resiliente para o SDR (/api/leads) com AbortController 2.5s
+      2. Envio assíncrono resiliente para o SDR (/api/leads) com AbortController 2.5s
       try {
         const controller = new AbortController();
         const timer = setTimeout(() => controller.abort(), 2500);

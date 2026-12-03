@@ -98,6 +98,21 @@ h1 span {
   color: var(--h4t-gold) !important;
   font-family: 'Inter', sans-serif !important;
   font-weight: 600 !important;
+  letter-spacing: 0.04em !important;
+}
+
+/* ELIMINA PÍLULAS COLORIDAS (PADRÃO WALL STREET SÓBRIO) */
+.agent-tag, .tag-fiscal, .tag-caixa, .tag-sdr {
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid var(--h4t-gold) !important;
+  border-radius: 0 !important;
+  padding: 0 0 6px 0 !important;
+  color: var(--h4t-navy) !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.1em !important;
 }
 
 /* CARDS, TABELAS E BLOCOS */
