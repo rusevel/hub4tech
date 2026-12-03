@@ -1,0 +1,189 @@
+/* HUB4TECH — Identidade Visual Oficial (Dossiê v1.0)
+   Paleta: Azul Marinho Profundo (#0B1E2D) + Ouro Velho (#B89146 / #D4B26A) + Pedra Neutra (#F2F0EB)
+   Tipografia: Newsreader (Títulos) + Inter (Textos e UI)
+*/
+
+:root {
+  --bg-black: #F2F0EB !important;
+  --bg-card: #FAF9F6 !important;
+  --bg-card-hover: #FFFFFF !important;
+  --border-subtle: #DDD8CE !important;
+  --border-highlight: #B89146 !important;
+  --brand-red: #0B1E2D !important;
+  --brand-orange: #B89146 !important;
+  --brand-green: #166534 !important;
+  --brand-cyan: #132D42 !important;
+  --text-white: #141B24 !important;
+  --text-silver: #3B4654 !important;
+  --text-muted: #64707D !important;
+  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif !important;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  --font-mono: 'Inter', -apple-system, sans-serif !important;
+
+  --h4t-navy: #0B1E2D;
+  --h4t-navy-mid: #132D42;
+  --h4t-gold: #B89146;
+  --h4t-gold-light: #D4B26A;
+  --h4t-paper: #F2F0EB;
+  --h4t-surface: #FAF9F6;
+  --h4t-rule: #DDD8CE;
+}
+
+body {
+  background: var(--h4t-paper) !important;
+  color: #141B24 !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+}
+
+/* NAVEGAÇÃO UNIFORME AZUL MARINHO + OURO VELHO */
+nav {
+  background: rgba(11, 30, 45, 0.97) !important;
+  border-bottom: 2px solid var(--h4t-gold) !important;
+  backdrop-filter: blur(10px) !important;
+}
+
+.nav-logo-text, .brand-logo {
+  font-family: 'Newsreader', Georgia, serif !important;
+  color: #FFFFFF !important;
+}
+
+.nav-logo-text span {
+  color: var(--h4t-gold-light) !important;
+}
+
+.nav-tagline, .brand-badge {
+  color: var(--h4t-gold-light) !important;
+  background: transparent !important;
+  border-color: rgba(212, 178, 106, 0.35) !important;
+}
+
+.nav-link, .nav-contact-link {
+  color: #CBD5E1 !important;
+  white-space: nowrap;
+}
+
+.nav-link:hover, .nav-link.active, .nav-contact-link:hover {
+  color: var(--h4t-gold-light) !important;
+  border-bottom-color: var(--h4t-gold-light) !important;
+}
+
+.btn-nav-primary, .btn-main, .btn-agent-primary, .btn-submit {
+  background: var(--h4t-gold) !important;
+  color: var(--h4t-navy) !important;
+  border: 1px solid transparent !important;
+  font-weight: 700 !important;
+  white-space: nowrap;
+}
+
+.btn-nav-primary:hover, .btn-main:hover, .btn-agent-primary:hover, .btn-submit:hover {
+  background: var(--h4t-gold-light) !important;
+  color: var(--h4t-navy) !important;
+}
+
+/* TIPOGRAFIA EDITORIAL */
+h1, h2, h3 {
+  font-family: 'Newsreader', Georgia, 'Times New Roman', serif !important;
+  color: var(--h4t-navy) !important;
+  letter-spacing: -0.015em !important;
+}
+
+h1 span {
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  -webkit-text-fill-color: var(--h4t-gold) !important;
+  color: var(--h4t-gold) !important;
+}
+
+.kicker, .step-tag, .agent-role {
+  color: var(--h4t-gold) !important;
+  font-family: 'Inter', sans-serif !important;
+  font-weight: 600 !important;
+}
+
+/* CARDS, TABELAS E BLOCOS */
+.card, .entity-box, .table-wrap, .fit-box, .agent-card, .compare-section, .faq-item, .faq-card, .calc-box, .form-card, .result-box {
+  background: var(--h4t-surface) !important;
+  border: 1px solid var(--h4t-rule) !important;
+  color: #141B24 !important;
+  box-shadow: 0 2px 10px rgba(11, 30, 45, 0.04) !important;
+}
+
+.entity-box, .agent-card.featured {
+  border-top: 3px solid var(--h4t-navy) !important;
+}
+
+.anchor-banner, .guarantee-box, .cta-box, .cta-panel {
+  background: var(--h4t-navy) !important;
+  color: #FFFFFF !important;
+  border: 1px solid var(--h4t-gold) !important;
+}
+
+.anchor-banner *, .guarantee-box *, .cta-box *, .cta-panel * {
+  color: #E2E8F0 !important;
+}
+
+.anchor-banner h2, .guarantee-box h2, .cta-box h2, .cta-panel h2,
+.anchor-banner-title, .metric-item-num {
+  color: #FFFFFF !important;
+}
+
+.anchor-banner .btn-nav-primary, .guarantee-box .btn-main, .cta-box .btn-nav-primary, .cta-panel .btn-main {
+  color: var(--h4t-navy) !important;
+}
+
+.btn-sec, .btn-agent:not(.btn-agent-primary) {
+  background: var(--h4t-navy) !important;
+  color: #FFFFFF !important;
+  border: 1px solid var(--h4t-navy) !important;
+}
+
+.btn-sec:hover, .btn-agent:not(.btn-agent-primary):hover {
+  background: var(--h4t-navy-mid) !important;
+  color: var(--h4t-gold-light) !important;
+}
+
+/* INPUTS DE CALCULADORAS E DIAGNÓSTICO */
+input, select, textarea {
+  background: #FFFFFF !important;
+  color: #141B24 !important;
+  border: 1px solid #C8C1B4 !important;
+}
+
+table th {
+  background: #E9E6DF !important;
+  color: var(--h4t-navy) !important;
+}
+
+table td {
+  color: #3B4654 !important;
+  border-bottom-color: var(--h4t-rule) !important;
+}
+
+.col-hub4tech, .yes {
+  color: #166534 !important;
+  font-weight: 700 !important;
+}
+
+.no {
+  color: #991B1B !important;
+}
+
+.faq-q {
+  color: var(--h4t-navy) !important;
+}
+
+/* RODAPÉ AZUL MARINHO UNIFORME */
+footer {
+  background: var(--h4t-navy) !important;
+  color: #CBD5E1 !important;
+  border-top: 2px solid var(--h4t-gold) !important;
+  max-width: 100% !important;
+}
+
+footer a {
+  color: #CBD5E1 !important;
+}
+
+footer a:hover {
+  color: var(--h4t-gold-light) !important;
+}
