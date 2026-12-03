@@ -67,17 +67,32 @@ nav {
   border-bottom-color: var(--h4t-gold-light) !important;
 }
 
-.btn-nav-primary, .btn-main, .btn-agent-primary, .btn-submit {
+.btn-nav-primary, .btn-main, .btn-agent-primary, .btn-submit, button[type="submit"] {
   background: var(--h4t-gold) !important;
+  background-image: none !important;
   color: var(--h4t-navy) !important;
   border: 1px solid transparent !important;
   font-weight: 700 !important;
   white-space: nowrap;
 }
 
-.btn-nav-primary:hover, .btn-main:hover, .btn-agent-primary:hover, .btn-submit:hover {
+.btn-nav-primary:hover, .btn-main:hover, .btn-agent-primary:hover, .btn-submit:hover, button[type="submit"]:hover {
   background: var(--h4t-gold-light) !important;
+  background-image: none !important;
   color: var(--h4t-navy) !important;
+}
+
+/* CONTRASTE GARANTIDO EM TODOS OS TEXTOS SOBRE FUNDO CLARO */
+main p, main li, main dd, main label {
+  color: #3B4654 !important;
+}
+
+main strong, main b, main dt, main li strong {
+  color: #141B24 !important;
+}
+
+.check-list li, .benefit-list li, .trust-text, .trust-text strong {
+  color: #141B24 !important;
 }
 
 /* TIPOGRAFIA EDITORIAL */
